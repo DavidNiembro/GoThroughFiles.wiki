@@ -2,7 +2,7 @@
 
 
 
-![](https://github.com/DavidNiembro/GoThroughFiles/tree/master/.gitbook/assets/logo.png)
+![](https://raw.githubusercontent.com/DavidNiembro/GoThroughFiles/master/.gitbook/assets/logo.png)
 
 
 
