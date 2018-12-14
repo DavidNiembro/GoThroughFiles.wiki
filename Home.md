@@ -2,7 +2,7 @@
 
 
 
-![](./tree/master/.gitbook/assets/logo.png)
+![](./.gitbook/assets/logo.png)
 
 
 
